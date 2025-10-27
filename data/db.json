@@ -1,0 +1,280 @@
+{
+  "profile": {
+    "name": "Pam",
+    "at": "@PamPam",
+    "img_src": "/images/profile/profile_1.jpg"
+  },
+  "sidebar": [
+    {
+      "id": 1,
+      "name": "Cat Tower",
+      "icon_class_list": [
+        "uil",
+        "uil-house-user"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Hunt",
+      "icon_class_list": [
+        "uil",
+        "uil-compass"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Meow Alerts",
+      "icon_class_list": [
+        "uil",
+        "uil-bell"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Purr Chat",
+      "icon_class_list": [
+        "uil",
+        "uil-envelope-alt"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Scratching Post",
+      "icon_class_list": [
+        "uil",
+        "uil-bookmark"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Paw Tracker",
+      "icon_class_list": [
+        "uil",
+        "uil-chart-line"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Fur Style",
+      "icon_class_list": [
+        "uil",
+        "uil-palette"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Litter Box",
+      "icon_class_list": [
+        "uil",
+        "uil-setting"
+      ]
+    }
+  ],
+  "highline": [
+    {
+      "id": 1,
+      "title": "Cat Tales",
+      "background": "/images/highline/highline_1.jpg",
+      "img_src": "/images/profile/profile_2.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Whisker View",
+      "background": "/images/highline/highline_2.jpg",
+      "img_src": "/images/profile/profile_3.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Mood Paws",
+      "background": "/images/highline/highline_3.jpg",
+      "img_src": "/images/profile/profile_4.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Meow Mind",
+      "background": "/images/highline/highline_4.jpg",
+      "img_src": "/images/profile/profile_5.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Paw Feels",
+      "background": "/images/highline/highline_5.jpg",
+      "img_src": "/images/profile/profile_6.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Cuddle Moments",
+      "background": "/images/highline/highline_6.jpg",
+      "img_src": "/images/profile/profile_7.jpg"
+    }
+  ],
+  "cards": [
+    {
+      "id": 1,
+      "profile": {
+        "src": "/images/profile/profile_10.jpg",
+        "name": "Luna",
+        "position": "Somewhere",
+        "time": "15 MINUTES AGO"
+      },
+      "picture": {
+        "img_src": "/images/post/post_2.jpg"
+      },
+      "comment": {
+        "img_src_list": [
+          "/images/profile/profile_5.jpg",
+          "/images/profile/profile_6.jpg",
+          "/images/profile/profile_7.jpg"
+        ],
+        "first_people_name": "Ernest Achiever",
+        "like_peoples_number": 2323,
+        "comment_info": "Lana Rose Lorem ipsum dolor sit quisquam eius. #lifestyle",
+        "view_number": 3473
+      }
+    },
+    {
+      "id": 2,
+      "profile": {
+        "src": "/images/profile/profile_3.jpg",
+        "name": "Bella",
+        "position": "Somewhere",
+        "time": "15 MINUTES AGO"
+      },
+      "picture": {
+        "img_src": "/images/post/post_6.jpg"
+      },
+      "comment": {
+        "img_src_list": [
+          "/images/profile/profile_5.jpg",
+          "/images/profile/profile_6.jpg",
+          "/images/profile/profile_7.jpg"
+        ],
+        "first_people_name": "Ernest Achiever",
+        "like_peoples_number": 2323,
+        "comment_info": "Lana Rose Lorem ipsum dolor sit quisquam eius. #lifestyle",
+        "view_number": 3473
+      }
+    },
+    {
+      "id": 3,
+      "profile": {
+        "src": "/images/profile/profile_4.jpg",
+        "name": "Ginger",
+        "position": "Somewhere",
+        "time": "15 MINUTES AGO"
+      },
+      "picture": {
+        "img_src": "/images/post/post_7.jpg"
+      },
+      "comment": {
+        "img_src_list": [
+          "/images/profile/profile_5.jpg",
+          "/images/profile/profile_6.jpg",
+          "/images/profile/profile_7.jpg"
+        ],
+        "first_people_name": "Ernest Achiever",
+        "like_peoples_number": 2323,
+        "comment_info": "Lana Rose Lorem ipsum dolor sit quisquam eius. #lifestyle",
+        "view_number": 3473
+      }
+    },
+    {
+      "id": 4,
+      "profile": {
+        "src": "/images/profile/profile_5.jpg",
+        "name": "Captain",
+        "position": "Somewhere",
+        "time": "15 MINUTES AGO"
+      },
+      "picture": {
+        "img_src": "/images/post/post_8.jpg"
+      },
+      "comment": {
+        "img_src_list": [
+          "/images/profile/profile_5.jpg",
+          "/images/profile/profile_6.jpg",
+          "/images/profile/profile_7.jpg"
+        ],
+        "first_people_name": "Ernest Achiever",
+        "like_peoples_number": 2323,
+        "comment_info": "Lana Rose Lorem ipsum dolor sit quisquam eius. #lifestyle",
+        "view_number": 3473
+      }
+    },
+    {
+      "id": 5,
+      "profile": {
+        "src": "/images/profile/profile_7.jpg",
+        "name": "Belle",
+        "position": "Somewhere",
+        "time": "15 MINUTES AGO"
+      },
+      "picture": {
+        "img_src": "/images/post/post_3.jpg"
+      },
+      "comment": {
+        "img_src_list": [
+          "/images/profile/profile_5.jpg",
+          "/images/profile/profile_6.jpg",
+          "/images/profile/profile_7.jpg"
+        ],
+        "first_people_name": "Ernest Achiever",
+        "like_peoples_number": 2323,
+        "comment_info": "Lana Rose Lorem ipsum dolor sit quisquam eius. #lifestyle",
+        "view_number": 3473
+      }
+    }
+  ],
+  "message": [
+    {
+      "id": 1,
+      "src": "/images/profile/profile_2.jpg",
+      "name": "Toma",
+      "msg": "Hi, Long time no see!"
+    },
+    {
+      "id": 2,
+      "src": "/images/profile/profile_3.jpg",
+      "name": "Olly",
+      "msg": "Birthday Tomorrow!"
+    },
+    {
+      "id": 3,
+      "src": "/images/profile/profile_4.jpg",
+      "name": "Peek-A-Boo",
+      "msg": "lol u right."
+    },
+    {
+      "id": 4,
+      "src": "/images/profile/profile_5.jpg",
+      "name": "Phoebe",
+      "msg": "emm, sounds good."
+    },
+    {
+      "id": 5,
+      "src": "/images/profile/profile_6.jpg",
+      "name": "Alex",
+      "msg": "hang on, give me a sec."
+    }
+  ],
+  "request": [
+    {
+      "id": 1,
+      "src": "/images/profile/profile_7.jpg",
+      "name": "Louise",
+      "mutualFriendNum": 8
+    },
+    {
+      "id": 2,
+      "src": "/images/profile/profile_8.jpg",
+      "name": "Cherry",
+      "mutualFriendNum": 19
+    },
+    {
+      "id": 3,
+      "src": "/images/profile/profile_9.jpg",
+      "name": "Alira",
+      "mutualFriendNum": 12
+    }
+  ]
+}
